@@ -17,10 +17,6 @@ alt.data_transformers.enable("vegafusion")
 #Gather API key
 my_api_key = os.getenv("DEEPSEEK_API_KEY")
 
-'''#Open file with API key
-with open("streamlit project key.txt") as f:
-    api_key = f.read().strip()'''
-
 #Initialize OpenAI client with your API key
 client = OpenAI(api_key=my_api_key,
                 base_url="https://api.deepseek.com")
