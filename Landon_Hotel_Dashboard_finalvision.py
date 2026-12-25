@@ -15,7 +15,7 @@ import traceback
 alt.data_transformers.enable("vegafusion")
 
 #Gather API key
-my_api_key = os.getnv("DEEPSEEK_API_KEY")
+my_api_key = os.getenv("DEEPSEEK_API_KEY")
 
 '''#Open file with API key
 with open("streamlit project key.txt") as f:
